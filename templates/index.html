@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Prediction Analysis</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🚦 Traffic Prediction Analysis</h1>
+
+        <p class="subtitle">
+            AI-Based Live Traffic Congestion Prediction
+        </p>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="locationInput"
+                placeholder="Enter Location (Example: Gandhipuram, Coimbatore)"
+            >
+
+            <button onclick="checkTraffic()">
+                Predict Traffic
+            </button>
+
+        </div>
+
+        <div class="result-box" id="resultBox">
+
+            <div class="empty-state">
+
+                <h2>📍 Search a Location</h2>
+
+                <p>
+                    Enter a city or area to view
+                    live traffic analysis.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
